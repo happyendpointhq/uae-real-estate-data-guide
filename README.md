@@ -139,19 +139,28 @@ Understanding the market context helps when working with the data.
 - Warehouses
 - Showrooms
 
-### Key areas and typical price ranges (AED per sqft, 2025-2026)
+### Rents, prices and yields by area (registered transactions, 12 months to 1 December 2026)
 
-| Area | For Sale (AED/sqft) | Gross Rental Yield |
-|---|---|---|
-| Palm Jumeirah | 3,200 - 5,000+ | 4-5% |
-| Downtown Dubai | 2,600 - 3,200 | 5-6% |
-| Dubai Marina | 2,200 - 2,800 | 6-7% |
-| Business Bay | 1,700 - 2,200 | 6-7% |
-| Dubai Hills Estate | 1,800 - 2,400 | 5-6% |
-| JLT | 1,200 - 1,700 | 7-8% |
-| JVC | 900 - 1,300 | 7-8% |
+Medians from Dubai Land Department (DLD) registered rental contracts (Ejari) and sales, residential only, for the 12 months to 1 December 2026, compared with the 12 months before. The gross yield is for ready 1-bedroom apartments: median annual rent divided by median resale price. Al Barsha has too few sales for a stable price or yield.
 
-Note: these are approximate ranges. Use the API's `/transactions` endpoint to get current data for specific areas.
+| Area | Median annual rent (AED) | Rent change vs prior 12 months | Rent contracts | Median sale price (AED/sqft) | 1-bed gross yield |
+|---|---|---|---|---|---|
+| [Palm Jumeirah](https://bayutapi.dev/blog/palm-jumeirah-property-transaction-data) | 190,000 | -4.8% | 5,005 | 3,586 | 4.7% |
+| [Downtown Dubai](https://bayutapi.dev/blog/downtown-dubai-property-transaction-data) | 145,000 | -3.3% | 11,057 | 2,930 | 5.1% |
+| [Dubai Marina](https://bayutapi.dev/blog/dubai-marina-property-transaction-data) | 108,000 | -6.1% | 15,396 | 2,134 | 5.7% |
+| [Business Bay](https://bayutapi.dev/blog/business-bay-property-transaction-data) | 92,000 | -5.0% | 19,982 | 2,414 | 5.6% |
+| [JLT](https://bayutapi.dev/blog/jlt-property-transaction-data) | 85,000 | 0.0% | 8,035 | 1,621 | 6.5% |
+| [JVC](https://bayutapi.dev/blog/jvc-property-transaction-data) | 65,000 | 0.0% | 32,370 | 1,470 | 6.9% |
+| [Al Barsha](https://bayutapi.dev/blog/al-barsha-property-transaction-data) | 77,831 | -0.1% | 16,617 | n/a | n/a |
+| All Dubai | 65,000 | +4.2% | 672,368 | 1,688 | |
+
+Each area links to a full breakdown by bedroom, with the code to rebuild it from the API's `transactions` endpoint. Updated monthly (last update 14 December 2026).
+
+More on the same data:
+
+- [Dubai rental market report 2026](https://bayutapi.dev/blog/dubai-rental-market-report-2026): rents by area and bedroom across all of Dubai
+- [Dubai rent report, November 2026](https://uaepropertyapi.com/reports/dubai-rent-report-november-2026): new leases vs renewals, month by month
+- Free samples on Hugging Face: [Dubai rental contracts](https://huggingface.co/datasets/happyendpoint/dubai-rental-contracts-2021-2026), [Dubai property sales](https://huggingface.co/datasets/happyendpoint/dubai-property-sales-transactions-2021-2026) and a [monthly market summary for the 50 busiest areas](https://huggingface.co/datasets/happyendpoint/dubai-real-estate-monthly-market-summary)
 
 ### Off-plan market
 
